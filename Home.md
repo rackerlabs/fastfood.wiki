@@ -30,7 +30,7 @@ $ python setup.py sdist bdist_wheel upload
 
 https://github.com/rackerlabs/fastfood/releases/new
 
-This will create the new tag. Prefix the new version tag with a `v`, e.g. `v0.1.9`
+Check the `This is a pre-release` box since you will need to edit and verify your release later. Click `Publish release`. This will create the new tag. Prefix the new version tag with a `v`, e.g. `v0.1.9`
 
 #### 5. Generate a changelog
 
@@ -45,3 +45,5 @@ $ git log --date=short --no-color \
     --pretty=format:'%h :heavy_minus_sign: %s :small_blue_diamond: %an' \
     <previous_version_tag>..HEAD
 ```
+
+#### 6. Go back to the release you published at https://github.com/rackerlabs/fastfood/releases and paste the changelog into the release description.
