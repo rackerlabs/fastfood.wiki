@@ -25,7 +25,7 @@ $ git ls-remote https://github.com/rackerlabs/fastfood master
 $ git rev-parse HEAD
 ```
 
-And making sure that the commit hashes are the same.
+Making sure that the commit hashes are the same.
 
 
 #### 3. Run the `upload` command thru `setup.py` and publish a source distribution and a universal wheel
