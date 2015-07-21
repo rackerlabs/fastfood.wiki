@@ -14,6 +14,8 @@ Given a version number `MAJOR.MINOR.PATCH`, increment the:
 `MINOR` version when you add functionality in a backwards-compatible manner, and  
 `PATCH` version when you make backwards-compatible bug fixes.
 
+Go to step 2 once your "bump version" PR is merged into [rackerlabs/fastfood@master](https://github.com/rackerlabs/fastfood/tree/master)
+
 #### 2. Re-pull master to ensure you are publishing the commit that is equivalent to [rackerlabs/fastfood@master](https://github.com/rackerlabs/fastfood/tree/master)
 
 #### 3. Run the `upload` command thru `setup.py` and publish a source distribution and a universal wheel
