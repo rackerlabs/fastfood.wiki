@@ -1,6 +1,6 @@
 ## Cutting a release
 
-### Create a pull-request to bump the version.
+### 1. Create a pull-request to bump the version.
 
 Bump the version number in [`fastfood/__about__.py`](https://github.com/rackerlabs/fastfood/blob/master/fastfood/__about__.py). 
 
@@ -14,21 +14,23 @@ Given a version number `MAJOR.MINOR.PATCH`, increment the:
 `MINOR` version when you add functionality in a backwards-compatible manner, and  
 `PATCH` version when you make backwards-compatible bug fixes.
 
-### Re-pull master to ensure you are publishing the commit that is equivalent to [rackerlabs/fastfood@master](https://github.com/rackerlabs/fastfood/tree/master)
+### 2. Re-pull master to ensure you are publishing the commit that is equivalent to [rackerlabs/fastfood@master](https://github.com/rackerlabs/fastfood/tree/master)
 
-#### You need to be a maintainer of fastfood on PyPI with your `~/.pypirc` configured in order to run the following command:
+### 3. Run the `upload` command thru `setup.py` and publish a source distribution and a universal wheel
+
+You need to be a maintainer of fastfood on PyPI with your `~/.pypirc` configured in order to run the following command:
 
 ```
 $ python setup.py sdist bdist_wheel upload
 ```
 
-#### Create a release through the GitHub UI:
+### 4. Create a release through the GitHub UI:
 
 https://github.com/rackerlabs/fastfood/releases/new
 
 This will create the new tag. Prefix the new version tag with a `v`, e.g. `v0.1.9`
 
-#### Generate a changelog
+### 5. Generate a changelog
 
 As seen here: https://github.com/rackerlabs/fastfood/releases/tag/v0.1.7
 
