@@ -48,7 +48,7 @@ $ git log --date=short --no-color \
 
 #### 6. Go back to the release you published at https://github.com/rackerlabs/fastfood/releases and paste the changelog into the release description.
 
-The previous published release through GitHub was a "pre-release", so change this to be final once you have verified that you can install the latest version by running
+The previous published release through GitHub was a "pre-release" if you checked the box, so change this to a final release once you have verified that you can install the latest version by running
 
 ```
 $ pip install -U fastfood
