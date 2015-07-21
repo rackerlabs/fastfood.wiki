@@ -18,6 +18,16 @@ Go to step 2 once your "bump version" PR is merged into [rackerlabs/fastfood@mas
 
 #### 2. Re-pull master to ensure you are publishing the commit that is equivalent to [rackerlabs/fastfood@master](https://github.com/rackerlabs/fastfood/tree/master)
 
+You could verify this by running:
+
+```
+$ git ls-remote https://github.com/rackerlabs/fastfood master
+$ git rev-parse HEAD
+```
+
+And making sure that the commit hashes are the same.
+
+
 #### 3. Run the `upload` command thru `setup.py` and publish a source distribution and a universal wheel
 
 You need to be a maintainer of fastfood on PyPI with your `~/.pypirc` configured in order to run the following command:
