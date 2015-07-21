@@ -4,6 +4,8 @@
 
 Bump the version number in [`fastfood/__about__.py`](https://github.com/rackerlabs/fastfood/blob/master/fastfood/__about__.py). 
 
+https://github.com/rackerlabs/fastfood/compare
+
 #### Semantic versioning rule(s) of thumb:
 
 Given a version number MAJOR.MINOR.PATCH, increment the:
